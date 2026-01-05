@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <!-- BACKGROUND VIDEO -->
+    <video
+      src="Assets/backgroundVid.mp4"
+      loop
+      muted
+      autoplay
+      plays-inline
+      id="bg-video"
+    ></video>
+
+    <!-- DARK OVERLAY -->
+    <div class="overlay"></div>
+
+    <!-- MAIN CONTAINER -->
+    <div class="container">
+      <!-- HEADINGS BOX -->
+      <header class="header">
+        <h1>Rock Paper Scissors</h1>
+      </header>
+
+      <!-- GAME CARD BOX -->
+      <div class="game-card">
+        <!-- PLAYER BOX -->
+        <div class="players player">
+          <h1 class="heading">Player</h1>
+          <i id="playerHand" class="fa-solid fa-hand-back-fist"></i>
+        </div>
+
+        <div class="startBox">
+          <p class="start">START!</p>
+          <button class="restart">
+            <i class="icon fa-solid fa-arrow-rotate-right"></i>
+          </button>
+        </div>
+
+        <!-- COMPUTER BOX -->
+        <div class="players computer">
+          <h1 class="heading">Computer</h1>
+          <i id="computerHand" class="fa-solid fa-hand-back-fist"></i>
+        </div>
+      </div>
+
+      <!-- CHOOSE BOX -->
+      <div class="chooseHand">
+        <p class="choose">CHOOSE</p>
+        <div class="chooseBtn">
+          <!-- ROCK PAPER SCISSORS BUTTON -->
+          <button class="btn" id="rock">
+            <i class="iconSize fa-solid fa-hand-back-fist" id="rockIcon"></i>
+          </button>
+          <button class="btn" id="paper">
+            <i class="iconSize fa-solid fa-hand"></i>
+          </button>
+          <button class="btn" id="scissors">
+            <i class="iconSize fa-solid fa-hand-scissors"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
